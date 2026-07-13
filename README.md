@@ -1,5 +1,18 @@
 # Free Lead Intake Checklist for Small Service Businesses
 
+## Download the free starter kit
+
+**[Download Lead Intake Starter v1.0.0](https://github.com/evoschube-ai/lead-intake-template-pack/releases/latest/download/lead-intake-starter-v1.0.0.zip)**
+
+The download includes:
+
+- A ready-to-import CSV lead board
+- Three copy-ready customer response templates
+- A 10-minute setup guide
+
+You can also [browse the starter files](sample/) before downloading. No email,
+account, or payment is required for the free starter.
+
 Use this checklist when quote requests, bookings, or client messages arrive
 through several places at once. It is designed for small shops, independent
 creators, consultants, and local service businesses.
@@ -62,7 +75,7 @@ The **$97 Lead Intake Template Pack** includes copy-ready form structure, ten
 reply and follow-up templates, board fields, five follow-up sequences, and a
 setup checklist:
 
-**[See the Lead Intake Template Pack](https://evoschube-store.pages.dev/lead-intake-template-pack.html?utm_source=github&utm_medium=repository&utm_campaign=lead_intake_pack)**
+**[See the Lead Intake Template Pack](https://evoschube-store.pages.dev/lead-intake-template-pack.html?utm_source=github-readme-paid&utm_medium=repository&utm_campaign=lead_intake_pack)**
 
 Secure checkout is hosted by Stripe. It is a one-time payment, not a
 subscription.

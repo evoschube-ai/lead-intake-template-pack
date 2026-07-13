@@ -1,0 +1,2 @@
+received_at,status,customer_name,reply_method,email_or_phone,request,desired_date,location,budget_range,asset_link,owner,next_action,next_action_date,last_contacted_at,source,notes
+2026-07-13T12:00:00Z,new,Example Customer,email,customer@example.com,Example quote request,2026-07-20,Example City,$500-$1000,,Owner Name,Review request and ask one qualifying question,2026-07-13,,website,Delete this fictional example row after import
