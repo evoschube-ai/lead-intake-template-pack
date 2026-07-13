@@ -14,7 +14,7 @@ Delete the example row after importing. Replace every bracketed field before
 sending a response, and verify any pricing or timing claim.
 
 SHA-256 for `lead-intake-starter-v1.0.0.zip`:
-`740ac8f15063f43df051b005b83b6bcdfd7e61542d07201113ba54dab9351fdf`
+`c38716b410847c68a692f5c411c5e2e8c09d693aa528e610ac4c302b2d04306e`
 
 Need the expanded system? The $97 pack adds ten response templates, five
 follow-up sequences, complete form structure, board fields, and a setup
